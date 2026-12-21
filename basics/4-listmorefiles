@@ -1,2 +1,2 @@
-#!/bash/basics
+#!/bin/bash
 ls -la
