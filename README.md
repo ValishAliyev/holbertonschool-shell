@@ -1,1 +1,1 @@
-Holberton Scool Shell projects
+Holberton Scool Shell project
